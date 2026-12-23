@@ -209,6 +209,9 @@ for compatibility.
 
 ### Fixed
 
+- **Multi-part WhatsApp replies now pause between messages.** The first
+  pending part still sends right away, including when a reply resumes.
+
 - **A failed upload to a node's folder leaves nothing on the node.** An
   upload of several files that failed on a later one (too many, one over
   16 MiB, a hidden name, the request cut off) kept the earlier files on
